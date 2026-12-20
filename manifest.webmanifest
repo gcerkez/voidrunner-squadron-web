@@ -1,0 +1,17 @@
+{
+  "name": "VoidRunner Squadron",
+  "short_name": "VoidRunner",
+  "description": "Pilot the orbital highway, leap between decks and lead a squadron into six alternate realms.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080924",
+  "theme_color": "#080924",
+  "categories": ["games"],
+  "icons": [
+    { "src": "./app/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./app/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./app/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
