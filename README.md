@@ -2,7 +2,9 @@
 
 [Play now](https://gcerkez.github.io/voidrunner-squadron-web/) · [itch.io](https://gcerkez.itch.io/voidrunner-squadron) · [JerryRigged Games](https://jerryriggedgames.web.app/voidrunner-squadron.html) · [Home screen shortcut](https://jerryriggedgames.web.app/play/voidrunner-squadron/)
 
-**Version 1.6.4** brings 40 campaign missions and 400 fixed courses. Fly parallel highways, catch an angled ramp or jump to the upper road. At a portal, choose a side world to earn more upgrades before you fight the boss. Look for escape decks when the boss telegraphs an attack.
+**Version 1.6.5** brings five ships, 40 campaign missions and 400 fixed courses. Upgrade Tractor Field to draw loot from adjacent highways. At a portal, choose a side world to earn more equipment before the boss.
+
+Watch for lavender enemy shields. Break a Sentinel’s shield before it charges, dodge the Sapper’s two blasts, and leave a Volley fighter room for its second shot. The Dreadnought has new attacks and shielded escorts at the end of the Grand Circuit.
 
 ## First flight
 
